@@ -36,3 +36,7 @@ Esses pontos envolvem diferentes perspectivas do CAF, incluindo Negócios, Plata
 - **Clientes:** seriam ouvidas e informadas sobre a proposta. Antes de pensar em implementar, poderíamos perguntar o que acham da ideia e usar as respostas para avaliar o interesse e ajustar a proposta.
 
 A pesquisa com as clientes é uma possibilidade para validar a ideia; ainda não foi realizada como parte deste exercício.
+
+## Perspectiva de Governança: acompanhamento
+
+Para avaliar se o plano estaria dando certo, observaria se as clientes demonstram interesse e realmente contratam essa modalidade. Ao longo de um período mais longo, como o exemplo de um plano de 12 meses, buscaria entender a experiência delas e se o negócio consegue atender a essa necessidade de maneira saudável. A duração e os resultados são hipotéticos; não são um plano contratado nem uma avaliação já realizada.
