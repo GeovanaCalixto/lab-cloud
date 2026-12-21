@@ -1,15 +1,30 @@
 # Estudo prático: AWS CAF e Hub da Diarista
 
-**Status:** em andamento. Este é um exercício de estudo, não uma implementação no Hub nem uma migração realizada.
+**Status:** em andamento. Este é um exercício conceitual, não uma implementação do plano no Hub nem uma migração realizada.
 
 ## Contexto
 
-Estou explorando uma ideia ainda em avaliação: um plano mensal para clientes do Hub da Diarista. Pensei nessa possibilidade para tornar os agendamentos recorrentes e o pagamento mais práticos para as clientes e, ao mesmo tempo, trabalhar a fidelização.
+Estou explorando uma ideia ainda em avaliação: oferecer um plano mensal para clientes frequentes do Hub da Diarista. Parto do cenário em que uma cliente pode contratar serviços por data e pagar 40% antecipadamente, mas a demanda pontual acontece sem que eu saiba previamente quando cada contratação virá.
+
+O plano seria uma alternativa, não uma obrigação para todas as clientes. Como exemplo, poderia incluir duas diárias por mês, com escolha das datas, evitando que a cliente precise contratar separadamente cada serviço. As condições ainda precisariam ser definidas.
 
 ## Objetivo do exercício
 
 Quero usar o exemplo para praticar as perspectivas e as fases do AWS Cloud Adoption Framework e compreender como o AWS Well-Architected pode complementar a análise da solução.
 
-## Desenvolvimento
+## Perspectiva de Negócios: resultado esperado
 
-Vou construir a análise durante o estudo. A primeira perspectiva será Negócios; minhas respostas e as próximas etapas ainda serão desenvolvidas.
+Quero avaliar se a mensalidade pode fortalecer a fidelização, ampliar o tempo de relacionamento e o valor gerado por cliente ao longo desse relacionamento (lifetime value). Também busco receita recorrente e maior previsibilidade para o fluxo de caixa, já que os pagamentos do plano estariam associados a datas mensais. Esses benefícios são hipóteses, não resultados comprovados.
+
+O plano também precisaria ser prático para a cliente: ela teria uma frequência de serviços prevista e escolheria as datas de sua preferência. Nem todas as clientes precisariam aderir.
+
+A precificação deve fazer sentido para a cliente e para o negócio, considerando os custos envolvidos e a quantidade de diárias incluídas, para evitar prejuízo. O preço e as condições de duração, inclusive uma eventual contratação anual, ainda precisariam ser avaliados.
+
+## Primeiras necessidades para a mudança
+
+- Atualizar a plataforma para apresentar a opção de plano e explicar claramente como funcionaria.
+- Avaliar a precificação, os custos e as condições.
+- Comunicar os planos às clientes.
+- Planejar como a operação funcionaria na prática.
+
+Esses pontos envolvem diferentes perspectivas do CAF, incluindo Negócios, Plataforma, Pessoas e Operações. Vou detalhar quem participa e como se prepara ao avançar na análise.
