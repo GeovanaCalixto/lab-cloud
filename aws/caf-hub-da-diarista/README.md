@@ -44,3 +44,13 @@ Para avaliar se o plano estaria dando certo, observaria se as clientes demonstra
 Não precisaria esperar o fim do período para acompanhar a saúde do fluxo de caixa, o retorno do plano e os feedbacks e pedidos de suporte das clientes. Essas observações poderiam ajudar a identificar necessidades de ajuste ao longo do caminho.
 
 Também preciso alinhar como lidar com a mudança de uma data escolhida pela cliente e qual prioridade seria dada às solicitações dentro dos planos. Essas regras ainda não foram definidas.
+
+## Perspectiva de Plataforma: situação atual e proposta
+
+Hoje, a cliente se cadastra uma vez e acessa sua conta para agendar. Dados como endereço e características do imóvel ficam disponíveis e podem ser editados. Ela escolhe a data, realiza o pagamento e confere o agendamento na agenda; se houver um problema, pode entrar em contato com o suporte para correção.
+
+Para o exercício, imagino adaptar o cadastro e o painel para escolher entre contratação por serviço ou planos, cujos nomes e condições ainda preciso definir. No painel, a cliente poderia consultar seus direitos, a quantidade de diárias incluídas, definir ou alterar datas e gerenciar a opção escolhida. A possibilidade de datas padrão também seria avaliada.
+
+Como hipótese a estudar, considero um contrato mínimo de 12 meses com pagamento mensal ou anual e possibilidade de cancelamento. A eventual multa, as condições de cancelamento e a regulamentação aplicável precisam ser verificadas antes de qualquer decisão.
+
+Também avalio formas de pagamento recorrente conforme a necessidade da cliente, como cartão, débito automático ou Pix Automático, sem boleto na proposta inicial. A disponibilidade e a implementação dessas opções ainda precisam ser verificadas. Nada disso foi implementado neste exercício.
