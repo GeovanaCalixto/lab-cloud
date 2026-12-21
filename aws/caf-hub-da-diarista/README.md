@@ -27,4 +27,12 @@ A precificação deve fazer sentido para a cliente e para o negócio, consideran
 - Comunicar os planos às clientes.
 - Planejar como a operação funcionaria na prática.
 
-Esses pontos envolvem diferentes perspectivas do CAF, incluindo Negócios, Plataforma, Pessoas e Operações. Vou detalhar quem participa e como se prepara ao avançar na análise.
+Esses pontos envolvem diferentes perspectivas do CAF, incluindo Negócios, Plataforma, Pessoas e Operações.
+
+## Perspectiva de Pessoas: envolvidos e alinhamento
+
+- **Eu:** cuidaria da parte técnica da plataforma e participaria da definição dos valores e da comunicação.
+- **Minha mãe:** alinharia comigo os valores e o que faz sentido para o trabalho dela e para o negócio na prática.
+- **Clientes:** seriam ouvidas e informadas sobre a proposta. Antes de pensar em implementar, poderíamos perguntar o que acham da ideia e usar as respostas para avaliar o interesse e ajustar a proposta.
+
+A pesquisa com as clientes é uma possibilidade para validar a ideia; ainda não foi realizada como parte deste exercício.
