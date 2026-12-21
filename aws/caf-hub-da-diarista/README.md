@@ -40,3 +40,7 @@ A pesquisa com as clientes é uma possibilidade para validar a ideia; ainda não
 ## Perspectiva de Governança: acompanhamento
 
 Para avaliar se o plano estaria dando certo, observaria se as clientes demonstram interesse e realmente contratam essa modalidade. Ao longo de um período mais longo, como o exemplo de um plano de 12 meses, buscaria entender a experiência delas e se o negócio consegue atender a essa necessidade de maneira saudável. A duração e os resultados são hipotéticos; não são um plano contratado nem uma avaliação já realizada.
+
+Não precisaria esperar o fim do período para acompanhar a saúde do fluxo de caixa, o retorno do plano e os feedbacks e pedidos de suporte das clientes. Essas observações poderiam ajudar a identificar necessidades de ajuste ao longo do caminho.
+
+Também preciso alinhar como lidar com a mudança de uma data escolhida pela cliente e qual prioridade seria dada às solicitações dentro dos planos. Essas regras ainda não foram definidas.
